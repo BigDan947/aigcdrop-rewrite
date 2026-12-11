@@ -1,0 +1,23 @@
+{
+  "flow_variance": {
+    "suspicion_weight": 0.6,
+    "length_weight": 0.4,
+    "length_cv_ref": 0.8
+  },
+  "syntax_pattern": {
+    "char_n": 3,
+    "word_n": 2,
+    "weights": {
+      "skeleton_repeat_ratio": 0.35,
+      "char_ngram_repeat": 0.25,
+      "word_bigram_repeat": 0.25,
+      "template_ratio": 0.15
+    }
+  },
+  "thresholds": {
+    "metric": {
+      "high": 70,
+      "mid": 45
+    }
+  }
+}

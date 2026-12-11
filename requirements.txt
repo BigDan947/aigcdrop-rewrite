@@ -1,0 +1,2 @@
+# 本地演示仅依赖 Python 标准库。
+# 建议使用 Python 3.10+，conda 环境 work。
